@@ -1,0 +1,24 @@
+# Baseline configuration for QuantumDreamNet
+# Experiment designed by John Doe, January 2025
+
+# Model architecture
+img_size: 256
+patch_size: 16
+embed_dim: 768
+depth: 12
+num_heads: 12
+mlp_ratio: 4.0
+
+# Training hyperparameters
+batch_size: 32
+num_epochs: 100
+learning_rate: 0.0001
+weight_decay: 0.05
+
+# Data
+data_path: "/data/dream_sequences"
+
+# Experiment notes:
+# - This baseline uses standard transformer depth (12 layers)
+# - John Doe found that deeper models (24 layers) caused overfitting
+# - Learning rate was tuned via grid search over [1e-3, 1e-4, 1e-5]

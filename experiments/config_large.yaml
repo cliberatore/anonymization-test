@@ -1,0 +1,24 @@
+# Large model configuration
+# Updated by John Doe after baseline experiments showed promise
+
+# Model architecture - scaled up
+img_size: 512
+patch_size: 16
+embed_dim: 1024
+depth: 24
+num_heads: 16
+mlp_ratio: 4.0
+
+# Training hyperparameters
+batch_size: 16  # Reduced due to memory constraints
+num_epochs: 200
+learning_rate: 0.00005  # Lower LR for larger model
+weight_decay: 0.05
+
+# Data
+data_path: "/data/dream_sequences"
+
+# Results notes (John Doe, Feb 2025):
+# - Larger model achieves better reconstruction quality
+# - Takes about 3x longer to train than baseline
+# - Requires 32GB GPU memory
